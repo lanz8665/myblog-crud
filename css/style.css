@@ -1,0 +1,423 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #334155;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    width: 92%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 75px;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 700;
+    color: #0f172a;
+    letter-spacing: -1px;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: #2563eb;
+}
+
+.logo i {
+    font-size: 26px;
+    color: #2563eb;
+    margin-right: 6px;
+    vertical-align: middle;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.menu li a {
+    color: #475569;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.menu li a:hover,
+.menu li a.active {
+    color: #2563eb;
+}
+
+.menu li a.btn-login {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 9px 20px;
+    border-radius: 8px;
+}
+
+.menu li a.btn-login:hover {
+    background-color: #1d4ed8;
+}
+
+.hero {
+    background-color: #1e3a5f;
+    color: #ffffff;
+    padding: 40px;
+    margin: 25px 0;
+    border-radius: 6px;
+    text-align: left;
+}
+
+.hero-label {
+    display: none;
+}
+
+.hero h1 {
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.hero h1::before {
+    content: "";
+    display: block;
+    width: 35px;
+    height: 3px;
+    background-color: #93c5fd;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 500px;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #e2e8f0;
+    margin: 0;
+}
+
+.btn-hero {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #1e3a5f;
+    padding: 9px 18px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 20px;
+    transition: background-color 0.2s;
+}
+
+.btn-hero i {
+    margin-left: 5px;
+}
+
+.btn-hero:hover {
+    background-color: #e2e8f0;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 3fr);
+    gap: 25px;
+    align-items: start;
+    margin-bottom: 40px;
+    scroll-margin-top: 100px;
+}
+
+.main {
+    background-color: white;
+    padding: 32px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+}
+
+.kategori {
+    display: inline-block;
+    padding: 3px 12px;
+    border-radius: 5px;
+    background-color: #eff6ff;
+    color: #2563eb;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.judul {
+    font-size: 30px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-top: 12px;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.penulis {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.penulis i {
+    color: #2563eb;
+    margin-right: 5px;
+}
+
+.main hr {
+    border: none;
+    border-top: 1px solid #e2e8f0;
+    margin-bottom: 22px;
+}
+
+.main p {
+    margin-bottom: 20px;
+    line-height: 1.9;
+    color: #475569;
+}
+
+.main p:last-child {
+    margin-bottom: 0;
+}
+
+.sidebar-card {
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    padding: 22px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+}
+
+.sidebar h3 {
+    font-size: 19px;
+    color: #0f172a;
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.sidebar img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    padding: 20px;
+    background-color: #eff6ff;
+}
+
+.sidebar p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #64748b;
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 15px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #2563eb;
+}
+
+.read-more:hover {
+    color: #1e40af;
+}
+
+.read-more i {
+    margin-left: 5px;
+}
+
+.kategori-list {
+    list-style: none;
+}
+
+.kategori-list li {
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.kategori-list li:last-child {
+    border-bottom: none;
+}
+
+.kategori-list a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 5px;
+    color: #475569;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.kategori-list a i {
+    width: 20px;
+    color: #2563eb;
+}
+
+.kategori-list a:hover {
+    color: #2563eb;
+    padding-left: 10px;
+}
+
+.footer {
+    padding: 35px 20px 0;
+    text-align: center;
+    background-color: #0f172a;
+    color: #94a3b8;
+}
+
+.footer h3 {
+    color: white;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.footer h3 span {
+    color: #60a5fa;
+}
+
+.footer p {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.social-media {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px 0 30px;
+}
+
+.social-media a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: #1e293b;
+    color: white;
+    transition: 0.3s;
+}
+
+.social-media a:hover {
+    background-color: #2563eb;
+    transform: translateY(-3px);
+}
+
+.copyright {
+    border-top: 1px solid #1e293b;
+    padding: 18px 0;
+    font-size: 13px;
+}
+
+@media screen and (max-width: 900px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 15px 0;
+        gap: 15px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 35px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+}
+
+@media screen and (max-width: 576px) {
+
+    .container {
+        width: 94%;
+    }
+
+    .header {
+        position: static;
+    }
+
+    .hero {
+        padding: 25px;
+        margin: 20px 0;
+    }
+
+    .hero h1 {
+        font-size: 24px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .main {
+        padding: 22px;
+    }
+
+    .judul {
+        font-size: 24px;
+    }
+
+    .penulis {
+        gap: 8px;
+        flex-direction: column;
+    }
+
+    .menu {
+        gap: 12px;
+    }
+
+    .menu li a {
+        font-size: 13px;
+    }
+
+}

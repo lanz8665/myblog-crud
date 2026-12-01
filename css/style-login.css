@@ -1,0 +1,167 @@
+
+    body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        background: linear-gradient(135deg, #f1f5f9, #dbeafe);
+        min-height: 100vh;
+        color: #334155;
+    }
+
+    .login-wrapper {
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 30px 15px;
+    }
+
+    .login-container {
+        width: 100%;
+        max-width: 420px;
+    }
+
+    .login-card {
+        background-color: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 16px;
+        padding: 35px;
+        box-shadow: 0 10px 40px rgba(15, 23, 42, 0.08);
+    }
+
+    /* Login Header */
+
+    .login-icon {
+        width: 70px;
+        height: 70px;
+        background-color: #eff6ff;
+        color: #2563eb;
+        border-radius: 18px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto 15px;
+        font-size: 28px;
+    }
+
+    .logo {
+        font-size: 32px;
+        font-weight: 800;
+        color: #0f172a;
+        letter-spacing: -1px;
+    }
+
+    .logo span {
+        color: #2563eb;
+    }
+
+    .login-title {
+        font-size: 20px;
+        font-weight: 700;
+        color: #0f172a;
+        margin-top: 12px;
+    }
+
+    .login-description {
+        font-size: 13px;
+        color: #64748b;
+        margin-bottom: 28px;
+    }
+
+    /* Form Login */
+
+    .form-group {
+        margin-bottom: 20px;
+    }
+
+    label {
+        font-size: 14px;
+        font-weight: 600;
+    }
+
+    .form-control {
+        height: 46px;
+        border-color: #cbd5e1;
+        font-size: 14px;
+    }
+
+    .form-control:focus {
+        border-color: #2563eb;
+        box-shadow: none;
+    }
+
+    .input-group-text {
+        background-color: #ffffff;
+        border-color: #cbd5e1;
+        color: #64748b;
+        width: 45px;
+        justify-content: center;
+    }
+
+    .input-group>.input-group-prepend>.input-group-text {
+        border-radius: 8px 0 0 8px;
+    }
+
+    .input-group>.form-control {
+        border-radius: 0 8px 8px 0;
+    }
+
+    /* Tombol Login */
+
+    .btn-login {
+        background-color: #2563eb;
+        color: #ffffff;
+        height: 46px;
+        border: none;
+        border-radius: 8px;
+        font-size: 15px;
+        font-weight: 600;
+        transition: 0.3s;
+    }
+
+    .btn-login:hover {
+        background-color: #1d4ed8;
+        color: #ffffff;
+    }
+
+    .btn-reset {
+        background-color: transparent;
+        color: #64748b;
+        font-size: 13px;
+        border: none;
+    }
+
+    .btn-reset:hover {
+        color: #dc2626;
+    }
+
+    /* Footer */
+
+    .back-home {
+        text-align: center;
+        border-top: 1px solid #e2e8f0;
+        padding-top: 18px;
+        margin-top: 18px;
+    }
+
+    .back-home a {
+        color: #2563eb;
+        font-size: 13px;
+        font-weight: 600;
+        text-decoration: none;
+    }
+
+    .back-home a:hover {
+        color: #1d4ed8;
+    }
+
+    .copyright {
+        text-align: center;
+        margin-top: 20px;
+        color: #64748b;
+        font-size: 12px;
+    }
+
+    @media (max-width: 576px) {
+        .login-card {
+            padding: 25px;
+        }
+    }
