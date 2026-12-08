@@ -18,6 +18,10 @@
 </head>
 
 <body>
+    <?php
+    // $password = '12345';
+    // echo password_hash($password, PASSWORD_DEFAULT);
+?>
 
     <div class="login-wrapper">
 
@@ -47,7 +51,7 @@
                 </div>
 
                 <!-- Form Login -->
-                <form action="dashboard.php" method="post">
+                <form action="proses-login.php" method="post">
 
                     <!-- Email -->
                     <div class="form-group">
